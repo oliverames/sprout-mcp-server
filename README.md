@@ -4,8 +4,10 @@
 
 <h1 align="center">Sprout Social MCP Server</h1>
 
+> **Archived.** I'm not working on this project anymore.
+
 <p align="center">
-  <strong>Sprout Social analytics, publishing, listening, messages, and cases through MCP</strong>
+  <strong>Let an AI assistant work with your Sprout Social account</strong>
 </p>
 
 <p align="center">
@@ -18,6 +20,7 @@
   <a href="https://www.npmjs.com/package/@oliverames/sprout-mcp-server"><img src="https://img.shields.io/npm/v/%40oliverames%2Fsprout-mcp-server?style=flat-square&color=f5a542" alt="npm"></a>
   <a href="https://github.com/oliverames/sprout-mcp-server/releases"><img src="https://img.shields.io/github/v/release/oliverames/sprout-mcp-server?style=flat-square&color=f5a542" alt="GitHub release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-f5a542?style=flat-square" alt="License"></a>
+  <a href="https://www.buymeacoffee.com/oliverames"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-support-f5a542?style=flat-square&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me a Coffee"></a>
 </p>
 
 <p align="center">
@@ -29,7 +32,7 @@
 
 ---
 
-A Model Context Protocol server for Sprout Social analytics, inbox messages, social listening, content publishing, media uploads, and support cases. It works with Claude, GPT, and other MCP clients.
+This is a Model Context Protocol (MCP) server that lets Claude, GPT and other MCP clients work with Sprout Social analytics, inbox messages, social listening, content publishing, media uploads and support cases.
 
 ## Why this exists
 
@@ -290,17 +293,17 @@ Analytics, messages, and publishing support all networks connected in your Sprou
 
 | Network | Analytics | Messages | Publishing |
 |---------|:---------:|:--------:|:----------:|
-| Instagram (Business & Creator) | ✅ | ✅ | ✅ |
-| Facebook Pages | ✅ | ✅ | ✅ |
-| X (Twitter) | ✅ | ✅ | ✅ |
-| LinkedIn (Pages & Personal) | ✅ | ✅ | ✅ |
-| TikTok | ✅ | ✅ | ✅ |
-| YouTube | ✅ | ✅ | ✅ |
-| Pinterest | ✅ | ✅ | ✅ |
-| Threads | ✅ | ✅ | ✅ |
-| Bluesky | ✅ | ✅ | N/A |
-| Google Business | ✅ | ✅ | ✅ |
-| WhatsApp | N/A | ✅ | N/A |
+| Instagram (Business & Creator) | Yes | Yes | Yes |
+| Facebook Pages | Yes | Yes | Yes |
+| X (Twitter) | Yes | Yes | Yes |
+| LinkedIn (Pages & Personal) | Yes | Yes | Yes |
+| TikTok | Yes | Yes | Yes |
+| YouTube | Yes | Yes | Yes |
+| Pinterest | Yes | Yes | Yes |
+| Threads | Yes | Yes | Yes |
+| Bluesky | Yes | Yes | N/A |
+| Google Business | Yes | Yes | Yes |
+| WhatsApp | N/A | Yes | N/A |
 
 ---
 
@@ -411,8 +414,6 @@ MIT
 
 Sprout Social is a trademark of Sprout Social, Inc. This independent project is not affiliated with or endorsed by Sprout Social, Inc.
 
----
-
 <p align="center">
   Built with the <a href="https://modelcontextprotocol.io">Model Context Protocol</a> · Powered by the <a href="https://developers.sproutsocial.com/">Sprout Social API</a>
 </p>
@@ -420,8 +421,16 @@ Sprout Social is a trademark of Sprout Social, Inc. This independent project is 
 ---
 
 <p align="center">
+  <a href="https://www.buymeacoffee.com/oliverames">
+    <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-support-f5a542?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me a Coffee">
+  </a>
+</p>
+
+<p align="center">
   <sub>
-    Maintained by Oliver Ames
-    &bull; <a href="https://github.com/oliverames/sprout-mcp-server">GitHub</a>
+    Built by <a href="https://ames.consulting">Oliver Ames</a> in Vermont
+    &bull; <a href="https://github.com/oliverames">GitHub</a>
+    &bull; <a href="https://linkedin.com/in/oliverames">LinkedIn</a>
+    &bull; <a href="https://bsky.app/profile/oliverames.bsky.social">Bluesky</a>
   </sub>
 </p>
