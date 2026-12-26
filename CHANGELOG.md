@@ -4,6 +4,9 @@ This file records user-facing changes. Dates use the release date in the America
 
 ## Unreleased
 
+## 1.4.0, 2026-12-26
+
+- Updated dependencies with known vulnerabilities, including `cross-spawn`, `axios`, `hono`, `@hono/node-server` and Sentry.
 - Fixed `sprout-mcp-login` failing to start when run as an installed binary: it had no shebang, so the shell tried to interpret it.
 - Fixed a confidential OAuth client losing its refresh: sign-in no longer saves the client secret, so the secret from the environment is now passed to the session for refresh when both name the same client, and never written to disk.
 - Fixed a callback race in sign-in that could redeem the authorization code twice and report failure for a login that succeeded. A second callback during the exchange is now answered with 409.
@@ -18,6 +21,9 @@ This file records user-facing changes. Dates use the release date in the America
 - Browser sign-in now reports a refused consent, saves nothing on any failure, and exits non-zero instead of leaving the callback server listening. It also gives up after ten minutes, and `SPROUT_OAUTH_PORT` moves the callback off port 3000 with a clear message when the port is taken.
 - Sign-in no longer writes the OAuth client secret to the session file, and a session without a refresh token is reported as needing a new sign-in instead of a corrupt file.
 - Added tests for the login callback server, the authorize URL, and credential precedence. The interactive flow previously had none.
+
+## 1.3.4, 2026-10-28
+
 - Updated `@hono/node-server` to 2.1.5 for [GHSA-rmxm-3fg6-px4f](https://github.com/advisories/GHSA-rmxm-3fg6-px4f).
 - Added optional Sentry error reporting, off unless `SENTRY_DSN` is set. Reports carry only the error type, a fixed message, stack frames, the tool name, and a Sprout 5xx status. Post content, customer messages, tool arguments, and Sprout responses are never sent. See "Error reporting" in the README.
 
