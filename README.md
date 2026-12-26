@@ -4,7 +4,7 @@
 
 <h1 align="center">Sprout Social MCP Server</h1>
 
-> **Archived.** I'm not working on this project anymore.
+> **Archived.** In December 2026 I cut back to the projects I'm actively working on, and this wasn't one of them.
 
 <p align="center">
   <strong>Let an AI assistant work with your Sprout Social account</strong>
